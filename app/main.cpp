@@ -5,7 +5,7 @@
 
 int main() {
     log_init();  // логирование в консоль
-    
+
     std::string path;
     std::cout << "Введите путь к текстовому файлу: ";
     std::getline(std::cin, path);
