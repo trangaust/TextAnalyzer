@@ -10,7 +10,9 @@ static bool use_file = false;
 static std::string timestamp_format = "%Y-%m-%d %H:%M:%S";  // формат по умолчанию
 
 void log_set_timestamp_format(const std::string& format) {
-    timestamp_format = format;
+    if (!format.empty()) {
+        timestamp_format = format;
+    }
 }
 
 static std::string get_timestamp() {
