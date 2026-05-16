@@ -1,0 +1,22 @@
+# Папки сборки и зависимостей
+build/
+_deps/
+out/
+
+# Файлы Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.user
+*.vcxproj.filters
+
+# Скомпилированные файлы
+*.exe
+*.lib
+*.dll
+*.obj
+*.o
+
+# Файлы логов
+*.log
+commit.log
