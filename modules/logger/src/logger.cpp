@@ -42,9 +42,9 @@ void log_init(const std::string& filename) {
 
 void log_message(LogLevel level, const std::string& message) {
     std::ostringstream formatted;
-    formatted << "[LOG] "
-        << "[" << get_timestamp() << "] "
+    formatted << "[" << get_timestamp() << "] "
         << "[" << level_to_string(level) << "] "
+        << "| "  // разделитель перед сообщением
         << message;
 
     if (use_file && log_file.is_open()) {
