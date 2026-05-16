@@ -7,7 +7,7 @@
 
 static std::ofstream log_file;
 static bool use_file = false;
-static std::string timestamp_format = "%Y-%m-%d %H:%M:%S";  // формат по умолчанию
+static std::string timestamp_format = "%Y-%m-%d %H:%M:%S";  // ГґГ®Г°Г¬Г ГІ ГЇГ® ГіГ¬Г®Г«Г·Г Г­ГЁГѕ
 
 void log_set_timestamp_format(const std::string& format) {
     if (!format.empty()) {
@@ -42,10 +42,10 @@ void log_init(const std::string& filename) {
 
 void log_message(LogLevel level, const std::string& message) {
     std::ostringstream formatted;
+ feature/conflict-part2
     formatted << "[" << get_timestamp() << "] ["
         << level_to_string(level) << "] "
-        << "MESSAGE: "  // Другой префикс!
-        << message;
+        << "MESSAGE: "  // Г„Г°ГіГЈГ®Г© ГЇГ°ГҐГґГЁГЄГ±!
 
     if (use_file && log_file.is_open()) {
         log_file << formatted.str() << std::endl;
