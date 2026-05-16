@@ -7,11 +7,16 @@
 
 static std::ofstream log_file;
 static bool use_file = false;
+static std::string timestamp_format = "%Y-%m-%d %H:%M:%S";  // формат по умолчанию
+
+void log_set_timestamp_format(const std::string& format) {
+    timestamp_format = format;
+}
 
 static std::string get_timestamp() {
     std::time_t now = std::time(nullptr);
     char buf[20];
-    std::strftime(buf, sizeof(buf), "%Y-%m-%d %H:%M:%S", std::localtime(&now));
+    std::strftime(buf, sizeof(buf), timestamp_format.c_str(), std::localtime(&now));
     return buf;
 }
 
