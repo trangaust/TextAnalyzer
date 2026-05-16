@@ -42,7 +42,8 @@ void log_init(const std::string& filename) {
 
 void log_message(LogLevel level, const std::string& message) {
     std::ostringstream formatted;
-    formatted << "[" << get_timestamp() << "] "
+    formatted << "[LOG] "
+        << "[" << get_timestamp() << "] "
         << "[" << level_to_string(level) << "] "
         << message;
 
